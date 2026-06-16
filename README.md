@@ -10,18 +10,7 @@
 [![APISIX](https://img.shields.io/badge/APISIX-7B6BF7?style=flat)]()
 [![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)]()
 
----
 
-## 🔭 Featured Projects
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [**kdebug**](https://github.com/jory-callan/kdebug) | K8s debug pod — test client IP, memory, CPU, latency with one curl | Go (Gin/Echo/Mux/NetHTTP) |
-| [**admin-go-starter**](https://github.com/jory-callan/admin-go-starter) | Production-ready Go admin backend scaffold with Echo | Go + Echo |
-| [**czw-sre**](https://github.com/jory-callan/czw-sre) | SRE knowledge & toolkit — observability, reliability patterns | K8s + Prometheus |
-| [**msgchatstorage**](https://github.com/jory-callan/msgchatstorage) | Message storage service | Go |
-
----
 
 ## 📊 GitHub Stats
 
